@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dbeafe">
+  <meta name="description" content="Pranav Arkatala is a software engineer and University of Georgia computer science student building backend, data, cloud, and AI systems.">
+  <meta property="og:title" content="Pranav Arkatala — Software Engineer">
+  <meta property="og:description" content="Software engineering experience and projects in backend systems, data pipelines, cloud infrastructure, and AI.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23252820'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='36' font-weight='700' fill='%23dbeafe'%3EPA%3C/text%3E%3C/svg%3E">
+  <title>Pranav Arkatala — Software Engineer Portfolio</title>
+  <style>
+    :root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#252820;background:#dbeafe;font-synthesis:none;text-rendering:optimizeLegibility;--ink:#252820;--muted:#666b73;--paper:#fffefa;--line:#d9e1ec;--accent:#a5402c;--olive:#526044;--blue:#dbeafe}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:24px}
+    body{margin:0}
+    a{color:inherit}
+    a:focus-visible{outline:3px solid #5269b5;outline-offset:4px}
+    .skip-link{position:absolute;top:8px;left:-9999px;z-index:10;padding:10px 14px;background:var(--ink);color:white}
+    .skip-link:focus{left:8px}
+    .wrap{max-width:1100px;margin:auto;padding:28px 34px 48px}
+    .top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #bdcde0;padding:4px 0 18px}
+    .wordmark{font-size:14px;font-weight:800;letter-spacing:-.3px;text-decoration:none}
+    .wordmark span{color:var(--accent)}
+    .nav{display:flex;gap:24px}
+    .nav a,.socials a{font-size:12px;color:#4e5968;text-decoration:none}
+    .nav a:hover,.socials a:hover{color:var(--accent)}
+    .hero{padding:80px 0 68px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+    .eyebrow,.section-label{text-transform:uppercase;letter-spacing:1.5px;font-size:10px;color:var(--accent);font-weight:800}
+    h1{font-size:clamp(48px,7vw,78px);line-height:.99;letter-spacing:-4px;margin:16px 0 20px;max-width:690px}
+    h1 em{font-family:Georgia,serif;font-weight:400;color:var(--olive)}
+    .intro{font-size:16px;line-height:1.75;color:#4f5865;max-width:610px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+    .button{display:inline-flex;align-items:center;justify-content:center;border-radius:5px;padding:12px 16px;background:var(--ink);color:#fff;text-decoration:none;font-size:12px;font-weight:700}
+    .button:hover{background:var(--accent)}
+    .button.ghost{background:transparent;color:var(--ink);border:1px solid #aebed1}
+    .portrait{width:min(100%,310px);aspect-ratio:4/4.6;justify-self:end;border-radius:48% 48% 6px 6px;display:grid;place-items:center;background:radial-gradient(ellipse at 52% 38%,#ebc9a8 0 15%,transparent 15.5%),radial-gradient(ellipse at 50% 33%,#4e473c 0 20%,transparent 20.5%),linear-gradient(135deg,#aebbd0,#f4e6d4);font:56px Georgia,serif;color:#fff9}
+    .section{padding:38px 0 48px;border-top:1px solid #bdcde0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:24px}
+    h2{font-size:30px;letter-spacing:-1.2px;margin:7px 0 0}
+    .section-description{max-width:370px;color:#586373;font-size:13px;line-height:1.65;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px}
+    .about-copy{font-size:15px;line-height:1.85;color:#4f5865;margin:0}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:0 22px;align-content:start}
+    .fact{padding:13px 0;border-bottom:1px solid var(--line)}
+    .fact span{display:block;color:#687383;font-size:10px;text-transform:uppercase;letter-spacing:1px}
+    .fact strong{display:block;font-size:13px;margin-top:6px;line-height:1.5}
+    .project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+    .project{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:21px;min-height:270px;display:flex;flex-direction:column;box-shadow:0 8px 24px #28364a0b}
+    .project-index{font:italic 13px Georgia;color:#8a9098}
+    .project-type{font-size:10px;color:var(--olive);background:#edf1e8;border-radius:20px;padding:6px 9px}
+    .project-top{display:flex;justify-content:space-between;align-items:center}
+    .project h3{font-size:17px;line-height:1.35;letter-spacing:-.4px;margin:24px 0 10px}
+    .project p{font-size:12px;color:#586373;line-height:1.75;margin:0}
+    .tags{font-size:11px;color:#626b78;line-height:1.6;margin-top:auto;padding-top:18px}
+    .experience-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px}
+    .timeline{border-left:1px solid #aebed1;padding-left:22px}
+    .timeline-item{position:relative;padding-bottom:25px}
+    .timeline-item:last-child{padding-bottom:0}
+    .timeline-item:before{content:"";position:absolute;width:9px;height:9px;left:-27px;top:4px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--blue)}
+    .timeline-item time{font-size:11px;color:#697383}
+    .timeline-item h3{font-size:15px;margin:5px 0}
+    .timeline-item p{font-size:12px;color:#586373;line-height:1.75;margin:5px 0 0}
+    .skill-groups{display:grid;gap:15px}
+    .skill-group{border-bottom:1px solid var(--line);padding-bottom:13px}
+    .skill-group h3{font-size:13px;margin:0 0 7px}
+    .skill-group p{font-size:12px;line-height:1.7;color:#586373;margin:0}
+    .contact{background:#eef3fa;border:1px solid var(--line);border-radius:8px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .contact h2{font-size:26px}
+    .contact p{font-size:13px;color:#586373;margin:8px 0 0}
+    .footer{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:20px;font-size:11px;color:#687383}
+    .socials{display:flex;gap:17px}
+    @media(max-width:820px){.wrap{padding:22px}.hero{gap:28px;padding:60px 0}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.experience-grid{gap:28px}.nav{gap:15px}}
+    @media(max-width:600px){.wrap{padding:16px}.nav{display:none}.hero{grid-template-columns:1fr;padding:44px 0;gap:28px}.hero h1{font-size:52px;letter-spacing:-2.8px}.portrait{justify-self:center;width:220px}.section-head{align-items:start;flex-direction:column;gap:10px}.about-grid,.experience-grid{grid-template-columns:1fr;gap:24px}.project-grid{grid-template-columns:1fr}.project{min-height:0}.contact,.footer{align-items:flex-start;flex-direction:column}.facts{column-gap:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    @media print{body,:root{background:#fff!important;color:#111!important}.wrap{max-width:none;padding:0}.top,.hero-actions{display:none!important}.hero{padding:20px 0;grid-template-columns:1fr}.portrait{display:none}.section{break-inside:avoid;padding:15px 0}.project-grid{grid-template-columns:1fr 1fr}.project{break-inside:avoid;box-shadow:none}.contact{background:#fff}.footer{color:#444}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="wordmark" href="#home">PRANAV<span>.</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="main-content">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div>
+          <div class="eyebrow">Software Engineer · AI &amp; Data · Systems</div>
+          <h1 id="hero-title">Pranav Arkatala <em>building reliable software that scales.</em></h1>
+          <p class="intro">I’m a Computer Science student (AI minor) at the University of Georgia and a Software Development Engineer Intern at Xen.AI. I build data pipelines, cloud infrastructure, and low-latency systems that turn messy problems into fast, reliable tools.</p>
+          <div class="hero-actions">
+            <a class="button" href="#projects">Explore selected work ↓</a>
+            <a class="button ghost" href="mailto:pranav.ark06@gmail.com">Email me ↗</a>
+            <a class="button ghost" href="https://github.com/pranavark06" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+        <div class="portrait" role="img" aria-label="Decorative initials PA">PA</div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="section-head"><div><div class="section-label">Engineering profile</div><h2 id="about-title">Reliable systems. Measurable impact.</h2></div><p class="section-description">Backend engineering, data pipelines, cloud infrastructure, and applied AI.</p></div>
+        <div class="about-grid">
+          <p class="about-copy">I’m pursuing a B.S. in Computer Science with a Minor in Artificial Intelligence at UGA, graduating December 2027. Across software engineering internships at Xen.AI and Pioneer Solutions, I’ve built Python, TypeScript, and SQL data pipelines, refactored document-processing workflows, and automated AWS infrastructure. My work has cut deployment time from two hours to 15 minutes. I care about clean architecture, measurable impact, and software that holds up under real traffic.</p>
+          <div class="facts">
+            <div class="fact"><span>Based in</span><strong>Athens, Georgia · Open to relocation</strong></div>
+            <div class="fact"><span>Studying</span><strong>B.S. Computer Science · Minor in AI</strong></div>
+            <div class="fact"><span>University</span><strong>University of Georgia · Dec 2027</strong></div>
+            <div class="fact"><span>Focus</span><strong>Backend · Data Pipelines · Systems · AI</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-head"><div><div class="section-label">Selected work</div><h2 id="projects-title">Systems built for real problems.</h2></div><p class="section-description">Project details and metrics are presented as supplied; repository links will be added when individual project URLs are confirmed.</p></div>
+        <div class="project-grid">
+          <article class="project"><div class="project-top"><span class="project-index">01</span><span class="project-type">AI &amp; data</span></div><h3>CourtVision — NBA Analytics Platform</h3><p>Built with a five-person Agile team: Spring Boot REST API with eight controllers and four services, normalized MySQL schema, and Python regex ETL migrating 1,314 games across 30 NBA teams. Java logistic-regression matchup predictor achieved 80% accuracy.</p><div class="tags">Java · Spring Boot · MySQL · Python · JavaScript</div></article>
+          <article class="project"><div class="project-top"><span class="project-index">02</span><span class="project-type">Software</span></div><h3>Multithreaded Task Scheduler</h3><p>Linux task scheduler using POSIX threads, fine-grained mutexes, and condition variables. Seven workers boosted CPU throughput by 40%, cut synchronization latency by 35%, and handled 7,500+ concurrent requests.</p><div class="tags">C/C++ · POSIX Threads · Linux</div></article>
+          <article class="project"><div class="project-top"><span class="project-index">03</span><span class="project-type">AI &amp; data</span></div><h3>Real-Time Fraud &amp; IDP Pipelines — Xen.AI</h3><p>Python, TypeScript, and SQL event pipelines plus refactored rule-based document-processing modules. Resume-reported outcomes include 60% fewer false-positive alerts, 22% lower latency, and 67% less manual testing.</p><div class="tags">Python · TypeScript · SQL · pytest · pandas</div></article>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <div class="section-head"><div><div class="section-label">Experience &amp; education</div><h2 id="experience-title">Engineering in production and practice.</h2></div><p class="section-description">Software engineering internships and computer science at UGA.</p></div>
+        <div class="experience-grid">
+          <div class="timeline">
+            <article class="timeline-item"><time>May 2026 – Present</time><h3>Software Development Engineer Intern</h3><p><strong>Xen.AI · Wilmington, DE · Remote</strong><br>Engineered Python, TypeScript, and SQL pipelines and REST/SOAP APIs; reduced false-positive alerts by 60%. Refactored IDP modules, cutting latency by 22% and increasing concurrent throughput by 15%. Built pytest suites that reduced manual verification time by 67%.</p></article>
+            <article class="timeline-item"><time>May 2025 – Aug 2025</time><h3>Software Engineering Intern</h3><p><strong>Pioneer Solutions Inc. · Atlanta, GA</strong><br>Provisioned AWS infrastructure with CloudFormation and automated operational fixes using Python, Bash, and Lambda. Resume-reported results include 99% database uptime, MTTD under two minutes, and deployments reduced from two hours to 15 minutes.</p></article>
+            <article class="timeline-item"><time>Expected Dec 2027</time><h3>B.S. Computer Science · Minor in Artificial Intelligence</h3><p><strong>University of Georgia · Athens, GA</strong><br>Coursework includes algorithms, databases, networks, systems programming, computer architecture, AI, probability and statistics, and HCI.</p></article>
+          </div>
+          <div class="skill-groups" aria-label="Technical skills">
+            <div class="skill-group"><h3>Languages &amp; APIs</h3><p>Python · C/C++ · Java · TypeScript · JavaScript · SQL · Bash · REST/SOAP APIs</p></div>
+            <div class="skill-group"><h3>AI/ML &amp; Data</h3><p>NumPy · Pandas · Scikit-Learn · ETL pipelines · Feature engineering · pytest</p></div>
+            <div class="skill-group"><h3>Systems</h3><p>Linux · POSIX Threads · Concurrency · Low-latency systems · Data structures &amp; algorithms</p></div>
+            <div class="skill-group"><h3>Cloud &amp; DevOps</h3><p>AWS Lambda · CloudFormation · CloudWatch · EC2 · S3 · RDS · VPC · IAM · Docker · GitHub Actions · Jenkins · CodePipeline · MySQL</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="contact"><div><div class="section-label">Open to software engineering opportunities</div><h2 id="contact-title">Let’s build what’s next.</h2><p>Reach me directly at <a href="mailto:pranav.ark06@gmail.com">pranav.ark06@gmail.com</a></p></div><a class="button" href="mailto:pranav.ark06@gmail.com">Email Pranav ↗</a></div>
+        <footer class="footer"><span>© <span id="year">2026</span> Pranav Arkatala</span><div class="socials"><a href="https://github.com/pranavark06" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#home">Back to top ↑</a></div></footer>
+      </section>
+    </main>
+  </div>
+  <script>document.querySelector('#year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
