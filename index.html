@@ -73,8 +73,61 @@
     .socials{display:flex;gap:17px}
     @media(max-width:820px){.wrap{padding:22px}.hero{gap:28px;padding:60px 0}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.experience-grid{gap:28px}.nav{gap:15px}}
     @media(max-width:600px){.wrap{padding:16px}.nav{display:none}.hero{grid-template-columns:1fr;padding:44px 0;gap:28px}.hero h1{font-size:52px;letter-spacing:-2.8px}.portrait{justify-self:center;width:220px}.section-head{align-items:start;flex-direction:column;gap:10px}.about-grid,.experience-grid{grid-template-columns:1fr;gap:24px}.project-grid{grid-template-columns:1fr}.project{min-height:0}.contact,.footer{align-items:flex-start;flex-direction:column}.facts{column-gap:14px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-    @media print{body,:root{background:#fff!important;color:#111!important}.wrap{max-width:none;padding:0}.top,.hero-actions{display:none!important}.hero{padding:20px 0;grid-template-columns:1fr}.portrait{display:none}.section{break-inside:avoid;padding:15px 0}.project-grid{grid-template-columns:1fr 1fr}.project{break-inside:avoid;box-shadow:none}.contact{background:#fff}.footer{color:#444}}
+    /* Engineering console theme */
+    :root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#dce8f2;background:#07111b;--ink:#07111b;--muted:#93a4b5;--paper:#0c1925;--line:#203342;--accent:#a3e635;--olive:#65d6c4;--blue:#07111b;color-scheme:dark}
+    body{background:radial-gradient(ellipse at 78% 7%,#102a36 0,transparent 38%),linear-gradient(#07111b,#0a1420);min-height:100vh}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:linear-gradient(#8ba1b008 1px,transparent 1px),linear-gradient(90deg,#8ba1b008 1px,transparent 1px);background-size:36px 36px}
+    .wrap{max-width:1180px}
+    .top{border-color:#284052}
+    .wordmark,.eyebrow,.section-label,.project-index,.project-type,.fact span,.timeline-item time,.mission-code,.hud-label,.badge-code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+    .wordmark span,.section-label,.eyebrow{color:var(--accent)}
+    .nav a,.socials a{color:#9eb0c1}
+    h1,h2,h3,strong{color:#e7f0f7}
+    h1{letter-spacing:-3px}
+    h1 em{color:var(--olive)}
+    .intro,.about-copy,.section-description,.project p,.timeline-item p,.skill-group p,.contact p{color:#a9bac8}
+    .button{background:var(--accent);color:#10200a;border-radius:3px}
+    .button:hover{background:#c4f66b}
+    .button.ghost{color:#dce8f2;border-color:#385164;background:#0d1b28}
+    .portrait{border:1px solid #456073;border-radius:12px;background-color:#132636;box-shadow:0 20px 60px #0008}
+    .section{border-color:#23394a}
+    .fact,.skill-group{border-color:#203342}
+    .project{background:linear-gradient(150deg,#10202d,#0a1520);border-color:#294052;border-radius:4px;box-shadow:0 12px 32px #0003}
+    .project:hover{border-color:#83ba39;transform:translateY(-3px)}
+    .project-type{color:#c1ee74;background:#1b2a1b;border-radius:3px}
+    .project-index{color:#71879a}
+    .tags{color:#8da2b4}
+    .project-repo{display:inline-flex;margin-top:14px;color:#b9ee67;font:12px ui-monospace,SFMono-Regular,Consolas,monospace;text-decoration:none}
+    .project-repo:hover{text-decoration:underline}
+    .timeline{border-color:#365166}
+    .timeline-item:before{background:var(--accent);box-shadow:0 0 0 4px #0b1722}
+    .contact{background:#0d1a26;border-color:#294052;border-radius:4px}
+    .contact p a{color:#c2f06a}
+    .footer{color:#8295a7}
+    .ops-console{border:1px solid #365166;background:linear-gradient(130deg,#0c1a26,#0a1520);padding:22px;margin:0 0 8px;position:relative}
+    .ops-console:before{content:"SYSTEM / PORTFOLIO QUESTS";position:absolute;top:-9px;left:14px;background:#07111b;padding:0 8px;color:#a3e635;font:10px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:1px}
+    .ops-top{display:grid;grid-template-columns:minmax(190px,.7fr) 1.3fr;gap:28px;align-items:center}
+    .level-label,.mission-code,.hud-label,.badge-code{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#92a7b8}
+    .level-value{font:700 25px ui-monospace,SFMono-Regular,Consolas,monospace;color:#e8f4fb;margin-top:7px}
+    .level-value span{color:#a3e635}
+    .xp-total{font:12px ui-monospace,SFMono-Regular,Consolas,monospace;color:#a3e635;margin-top:5px}
+    .progress-track{height:9px;background:#1a2b39;border:1px solid #2b4253;margin-top:10px;overflow:hidden}
+    .progress-fill{height:100%;width:0;background:linear-gradient(90deg,#5dbb8d,#a3e635);transition:width .25s ease}
+    .progress-caption{font:10px ui-monospace,SFMono-Regular,Consolas,monospace;color:#8da2b4;margin-top:6px}
+    .mission-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+    .mission{min-height:100px;padding:13px;background:#0b1722;border:1px solid #263c4d;color:#dce8f2;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .18s,background .18s}
+    .mission:hover{border-color:#a3e635;background:#11221e}
+    .mission-name{font-size:12px;font-weight:700;margin-top:9px}
+    .mission-status{font:10px ui-monospace,SFMono-Regular,Consolas,monospace;color:#7f93a5;margin-top:8px}
+    .mission.done{border-color:#648e3e}
+    .mission.done .mission-status{color:#b7ea72}
+    .badge-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+    .badge{padding:7px 9px;border:1px solid #263b4c;background:#09141e;color:#718397;font:10px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.3px}
+    .badge.unlocked{color:#c4f282;border-color:#648e3e;background:#162215}
+    @media(max-width:820px){.mission-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.ops-console{padding:18px 13px}.ops-top{grid-template-columns:1fr;gap:15px}.mission-grid{grid-template-columns:1fr 1fr}.mission{min-height:92px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.progress-fill,.mission{transition:none}}
+    @media print{body,:root{background:#fff!important;color:#111!important}.wrap{max-width:none;padding:0}.top,.hero-actions,.ops-console{display:none!important}.hero{padding:20px 0;grid-template-columns:1fr}.portrait{display:none}.section{break-inside:avoid;padding:15px 0}.project-grid{grid-template-columns:1fr 1fr}.project{break-inside:avoid;box-shadow:none}.contact{background:#fff}.footer{color:#444}}
   </style>
 </head>
 <body>
@@ -99,6 +152,17 @@
           </div>
         </div>
         <div class="portrait"><span class="avatar-fallback" aria-hidden="true">PA</span><img src="https://media.licdn.com/dms/image/v2/D4E03AQHQSB_XFMIq6w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1699715217918?e=1799280000&amp;v=beta&amp;t=EJE5bOo59di8R0Z9LW0mU-b7xvpwYwy340hJnjyfDes" alt="Pranav Arkatala" class="hero-avatar" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: inherit;" loading="eager" referrerpolicy="no-referrer" /></div>
+      </section>
+
+      <section class="ops-console" aria-labelledby="quest-title">
+        <div class="ops-top"><div><div class="level-label">Engineering profile rank</div><div class="level-value">LVL <span id="quest-level">01</span> / <span id="quest-rank">Junior Engineer</span></div><div class="xp-total"><span id="quest-xp">0</span> XP · LOCAL SAVE</div></div><div><div class="hud-label" id="quest-title">Portfolio mission progress</div><div class="progress-track" role="progressbar" aria-label="Progress to next engineer rank" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-fill" id="quest-progress"></div></div><div class="progress-caption" id="quest-caption">Explore the portfolio to earn experience.</div></div></div>
+        <div class="mission-grid" aria-label="Portfolio missions">
+          <a class="mission" href="#about" data-quest="profile"><span><span class="mission-code">MSN / 01</span><span class="mission-name">Review engineer profile</span></span><span class="mission-status">+25 XP · OPEN</span></a>
+          <a class="mission" href="#projects" data-quest="projects"><span><span class="mission-code">MSN / 02</span><span class="mission-name">Inspect shipped projects</span></span><span class="mission-status">+25 XP · OPEN</span></a>
+          <a class="mission" href="#experience" data-quest="experience"><span><span class="mission-code">MSN / 03</span><span class="mission-name">Scan experience log</span></span><span class="mission-status">+25 XP · OPEN</span></a>
+          <a class="mission" href="https://github.com/pranavark06/NbaStatsAnalysis" target="_blank" rel="noopener noreferrer" data-quest="repository"><span><span class="mission-code">MSN / 04</span><span class="mission-name">Open NBA analytics repo ↗</span></span><span class="mission-status">+25 XP · OPEN</span></a>
+        </div>
+        <div class="badge-row" aria-label="Achievement badges"><span class="badge" data-badge="profile">BADGE / PROFILE READ</span><span class="badge" data-badge="builder">BADGE / PROJECT SCOUT</span><span class="badge" data-badge="career">BADGE / CAREER TRACE</span><span class="badge" data-badge="source">BADGE / SOURCE DIVER</span></div>
       </section>
 
       <section class="section" id="about" aria-labelledby="about-title">
@@ -146,6 +210,16 @@
       </section>
     </main>
   </div>
-  <script>document.querySelector('#year').textContent=new Date().getFullYear();const avatar=document.querySelector('.hero-avatar');avatar.addEventListener('error',()=>avatar.remove());</script>
+  <script>
+    document.querySelector('#year').textContent=new Date().getFullYear();
+    const avatar=document.querySelector('.hero-avatar');avatar.addEventListener('error',()=>avatar.remove());
+    const questKey='pranav-portfolio-quests-v1';
+    const questDefaults={xp:0,completed:[]};
+    let questState;try{questState={...questDefaults,...JSON.parse(localStorage.getItem(questKey)||'{}')};if(!Array.isArray(questState.completed))questState.completed=[]}catch{questState={...questDefaults,completed:[]}}
+    const questRanks=['Junior Engineer','Systems Builder','Pipeline Engineer','Platform Architect','Staff Engineer'];
+    function renderQuests(){const level=Math.min(questRanks.length,Math.floor(questState.xp/100)+1),within=questState.xp%100;document.querySelector('#quest-level').textContent=String(level).padStart(2,'0');document.querySelector('#quest-rank').textContent=questRanks[level-1];document.querySelector('#quest-xp').textContent=questState.xp;document.querySelector('#quest-progress').style.width=(level===questRanks.length?100:within)+'%';document.querySelector('[role="progressbar"]').setAttribute('aria-valuenow',level===questRanks.length?100:within);document.querySelector('#quest-caption').textContent=level===questRanks.length?'Maximum rank reached · keep exploring.':`${within} / 100 XP to next rank`;document.querySelectorAll('[data-quest]').forEach(m=>{const done=questState.completed.includes(m.dataset.quest);m.classList.toggle('done',done);m.querySelector('.mission-status').textContent=done?'✓ COMPLETE':'+'+(25)+' XP · OPEN'});[['profile',['profile']],['builder',['projects']],['career',['experience']],['source',['repository']]].forEach(([badge,ids])=>{const unlocked=ids.every(id=>questState.completed.includes(id));document.querySelector(`[data-badge="${badge}"]`).classList.toggle('unlocked',unlocked)})}
+    document.querySelectorAll('[data-quest]').forEach(m=>m.addEventListener('click',()=>{const id=m.dataset.quest;if(!questState.completed.includes(id)){questState.completed.push(id);questState.xp+=25;try{localStorage.setItem(questKey,JSON.stringify(questState))}catch{}renderQuests()}}));
+    renderQuests();
+  </script>
 </body>
 </html>
