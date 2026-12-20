@@ -1,0 +1,30 @@
+[
+  {
+    "title": "CourtVision — NBA Analytics Platform",
+    "type": "AI & data",
+    "description": "Built with a five-person Agile team: Spring Boot REST API with eight controllers and four services, normalized MySQL schema, and Python regex ETL migrating 1,314 games across 30 NBA teams. Java logistic-regression matchup predictor achieved 80% accuracy.",
+    "tags": ["Java", "Spring Boot", "MySQL", "Python", "JavaScript"],
+    "link": "https://github.com/pranavark06/NbaStatsAnalysis",
+    "linkLabel": "View NBA analytics project on GitHub"
+  },
+  {
+    "title": "Multithreaded Task Scheduler",
+    "type": "Software",
+    "description": "Linux task scheduler using POSIX threads, fine-grained mutexes, and condition variables. Seven workers boosted CPU throughput by 40%, cut synchronization latency by 35%, and handled 7,500+ concurrent requests.",
+    "tags": ["C/C++", "POSIX Threads", "Linux"]
+  },
+  {
+    "title": "Real-Time Fraud & IDP Pipelines — Xen.AI",
+    "type": "AI & data",
+    "description": "Python, TypeScript, and SQL event pipelines plus refactored rule-based document-processing modules. Resume-reported outcomes include 60% fewer false-positive alerts, 22% lower latency, and 67% less manual testing.",
+    "tags": ["Python", "TypeScript", "SQL", "pytest", "pandas"]
+  },
+  {
+    "title": "Notification Screen Redesign — HCI Class Project",
+    "type": "Human-Computer Interaction",
+    "description": "Designed and refined notification screens for a human-computer interaction class project. The Figma prototype explores how notification content can be organized into a clear, usable interface.",
+    "tags": ["HCI", "Notification UI", "Interaction Design", "Figma"],
+    "link": "https://www.figma.com/make/9KJVRK7nEULhHPeFCNynAV/Refine-Notification-Screens--Copy-?p=f&t=W155ASzxHqLQv3jb-0",
+    "linkLabel": "View notification screens in Figma"
+  }
+]

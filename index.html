@@ -180,11 +180,8 @@
 
       <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="section-head"><div><div class="section-label">Selected work</div><h2 id="projects-title">Systems built for real problems.</h2></div><p class="section-description">Selected projects with direct links to their source repositories.</p></div>
-        <div class="project-grid">
-          <article class="project"><div class="project-top"><span class="project-index">01</span><span class="project-type">AI &amp; data</span></div><h3>CourtVision — NBA Analytics Platform</h3><p>Built with a five-person Agile team: Spring Boot REST API with eight controllers and four services, normalized MySQL schema, and Python regex ETL migrating 1,314 games across 30 NBA teams. Java logistic-regression matchup predictor achieved 80% accuracy.</p><div class="tags">Java · Spring Boot · MySQL · Python · JavaScript</div><a class="project-repo" href="https://github.com/pranavark06/NbaStatsAnalysis" target="_blank" rel="noopener noreferrer">View NBA analytics project on GitHub ↗</a></article>
-          <article class="project"><div class="project-top"><span class="project-index">02</span><span class="project-type">Software</span></div><h3>Multithreaded Task Scheduler</h3><p>Linux task scheduler using POSIX threads, fine-grained mutexes, and condition variables. Seven workers boosted CPU throughput by 40%, cut synchronization latency by 35%, and handled 7,500+ concurrent requests.</p><div class="tags">C/C++ · POSIX Threads · Linux</div></article>
-          <article class="project"><div class="project-top"><span class="project-index">03</span><span class="project-type">AI &amp; data</span></div><h3>Real-Time Fraud &amp; IDP Pipelines — Xen.AI</h3><p>Python, TypeScript, and SQL event pipelines plus refactored rule-based document-processing modules. Resume-reported outcomes include 60% fewer false-positive alerts, 22% lower latency, and 67% less manual testing.</p><div class="tags">Python · TypeScript · SQL · pytest · pandas</div></article>
-        </div>
+        <div class="project-grid" id="project-list" aria-live="polite" aria-busy="true"></div>
+        <noscript><p>Enable JavaScript to view the project list.</p></noscript>
       </section>
 
       <section class="section" id="experience" aria-labelledby="experience-title">
@@ -211,6 +208,23 @@
     </main>
   </div>
   <script>
+    const projectList=document.querySelector('#project-list');
+    fetch('./projects.json').then(response=>{if(!response.ok)throw new Error('Project list could not be loaded');return response.json()}).then(projects=>{
+      projectList.replaceChildren(...projects.map((project,index)=>{
+        const card=document.createElement('article');card.className='project';
+        const top=document.createElement('div');top.className='project-top';
+        const number=document.createElement('span');number.className='project-index';number.textContent=String(index+1).padStart(2,'0');
+        const type=document.createElement('span');type.className='project-type';type.textContent=project.type;
+        top.append(number,type);
+        const title=document.createElement('h3');title.textContent=project.title;
+        const description=document.createElement('p');description.textContent=project.description;
+        const tags=document.createElement('div');tags.className='tags';tags.textContent=(project.tags||[]).join(' · ');
+        card.append(top,title,description,tags);
+        if(project.link){const link=document.createElement('a');link.className='project-repo';link.href=project.link;link.target='_blank';link.rel='noopener noreferrer';link.textContent=(project.linkLabel||'View project')+' ↗';card.append(link)}
+        return card;
+      }));
+      projectList.setAttribute('aria-busy','false');
+    }).catch(error=>{projectList.setAttribute('aria-busy','false');projectList.textContent='Projects could not be loaded. Please refresh to try again.';console.error(error)});
     document.querySelector('#year').textContent=new Date().getFullYear();
     const avatar=document.querySelector('.hero-avatar');avatar.addEventListener('error',()=>avatar.remove());
     const questKey='pranav-portfolio-quests-v1';
